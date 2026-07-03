@@ -1,0 +1,17 @@
+id,title,authors,year,venue,status,topic_tags,priority,link,notes_file,notion_url
+38b51a93-ccd7-80a9-bcdd-d1f0525e8539,HourVideo,,2024,NeurIPS,Read First Pass,benchmark,High,https://hourvideo.stanford.edu/,papers/hourvideo.md,https://app.notion.com/p/38b51a93ccd780a9bcddd1f0525e8539
+38b51a93-ccd7-80f4-b450-ea8c3e7d3458,MLLM Survey,,2025,IEEE,Reading,survey,High,https://arxiv.org/pdf/2306.13549,papers/mllm-survey.md,https://app.notion.com/p/38b51a93ccd780f4b450ea8c3e7d3458
+38b51a93-ccd7-8023-aa00-f91d04eb2f66,ViT,,2021,ICLR,Read,vision encoder,Medium,https://arxiv.org/pdf/2010.11929,papers/vit.md,https://app.notion.com/p/38b51a93ccd78023aa00f91d04eb2f66
+38b51a93-ccd7-8034-ba39-d2ce9b5583f6,CLIP,,2021,ICML,Read,text-image alignment; vision encoder,Medium,https://arxiv.org/pdf/2103.00020,papers/clip.md,https://app.notion.com/p/38b51a93ccd78034ba39d2ce9b5583f6
+38b51a93-ccd7-80b9-9ee8-d123c09101c2,OpenCLIP,,2023,CVPR,Read,text-image alignment; vision encoder,Low,https://arxiv.org/pdf/2212.07143,papers/openclip.md,https://app.notion.com/p/38b51a93ccd780b99ee8d123c09101c2
+38b51a93-ccd7-806b-bfd3-c8712f584022,EVA-Clip,,2023,arXiv,Read,text-image alignment; vision encoder,Low,http://arxiv.org/pdf/2303.15389,papers/eva-clip.md,https://app.notion.com/p/38b51a93ccd7806bbfd3c8712f584022
+38b51a93-ccd7-8032-8a00-f378c1e649c9,SigLip,,2023,ICCV,Read,vision encoder; text-image alignment,Low,https://arxiv.org/pdf/2303.15343,papers/siglip.md,https://app.notion.com/p/38b51a93ccd780328a00f378c1e649c9
+38e51a93-ccd7-8084-ba83-c868ddfde3ef,LLaMA,,2023,arXiv preprint,Read,LLM_backbone,Medium,https://arxiv.org/pdf/2302.13971,papers/llama.md,https://app.notion.com/p/38e51a93ccd78084ba83c868ddfde3ef
+38e51a93-ccd7-80e8-a7b4-f6997b0a4dfd,Vicuna,,2023,Blog,Read,LLM_backbone,Medium,https://www.lmsys.org/blog/2023-03-30-vicuna/,papers/vicuna.md,https://app.notion.com/p/38e51a93ccd780e8a7b4f6997b0a4dfd
+38e51a93-ccd7-80dc-a0f6-f283bfaaaf74,Flan,,2022,arXiv,Read,LLM_backbone,Medium,https://arxiv.org/pdf/2210.11416,papers/flan.md,https://app.notion.com/p/38e51a93ccd780dca0f6f283bfaaaf74
+38e51a93-ccd7-806f-ae61-dba05077d19e,LLaMA 2,,2023,arXiv,Read First Pass,LLM_backbone,,https://arxiv.org/pdf/2307.09288,papers/llama-2.md,https://app.notion.com/p/38e51a93ccd7806fae61dba05077d19e
+39051a93-ccd7-8003-8d4a-f8f302459c56,Qwen,,2023,arXiv,Read First Pass,LLM_backbone,,https://arxiv.org/pdf/2309.16609,papers/qwen.md,https://app.notion.com/p/39051a93ccd780038d4af8f302459c56
+39051a93-ccd7-80f1-90bc-c2cb45700cf0,BLIP2,,2023,ICML,Read,modality interface,,https://arxiv.org/pdf/2301.12597,papers/blip2.md,https://app.notion.com/p/39051a93ccd780f190bcc2cb45700cf0
+39151a93-ccd7-803b-95c7-d5af0871955d,LLaVA,,2023,Neurips,Read,modality interface,,https://arxiv.org/pdf/2304.08485,papers/llava.md,https://app.notion.com/p/39151a93ccd7803b95c7d5af0871955d
+39151a93-ccd7-80ac-bb1b-f332de426166,MM1,,2024,ECCV,Read,ablation,,https://arxiv.org/pdf/2403.09611,papers/mm1.md,https://app.notion.com/p/39151a93ccd780acbb1bf332de426166
+39151a93-ccd7-80b4-aed5-f5503b06bc49,Flamingo,,2022,Neurips,Read,,,https://arxiv.org/pdf/2204.14198,papers/flamingo.md,https://app.notion.com/p/39151a93ccd780b4aed5f5503b06bc49

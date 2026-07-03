@@ -1,0 +1,244 @@
+[
+  {
+    "id": "38b51a93-ccd7-80a9-bcdd-d1f0525e8539",
+    "title": "HourVideo",
+    "authors": "",
+    "year": "2024",
+    "venue": "NeurIPS",
+    "status": "Read First Pass",
+    "topic_tags": [
+      "benchmark"
+    ],
+    "priority": "High",
+    "link": "https://hourvideo.stanford.edu/",
+    "notes_file": "papers/hourvideo.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd780a9bcddd1f0525e8539"
+  },
+  {
+    "id": "38b51a93-ccd7-80f4-b450-ea8c3e7d3458",
+    "title": "MLLM Survey",
+    "authors": "",
+    "year": "2025",
+    "venue": "IEEE",
+    "status": "Reading",
+    "topic_tags": [
+      "survey"
+    ],
+    "priority": "High",
+    "link": "https://arxiv.org/pdf/2306.13549",
+    "notes_file": "papers/mllm-survey.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd780f4b450ea8c3e7d3458"
+  },
+  {
+    "id": "38b51a93-ccd7-8023-aa00-f91d04eb2f66",
+    "title": "ViT",
+    "authors": "",
+    "year": "2021",
+    "venue": "ICLR",
+    "status": "Read",
+    "topic_tags": [
+      "vision encoder"
+    ],
+    "priority": "Medium",
+    "link": "https://arxiv.org/pdf/2010.11929",
+    "notes_file": "papers/vit.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd78023aa00f91d04eb2f66"
+  },
+  {
+    "id": "38b51a93-ccd7-8034-ba39-d2ce9b5583f6",
+    "title": "CLIP",
+    "authors": "",
+    "year": "2021",
+    "venue": "ICML",
+    "status": "Read",
+    "topic_tags": [
+      "text-image alignment",
+      "vision encoder"
+    ],
+    "priority": "Medium",
+    "link": "https://arxiv.org/pdf/2103.00020",
+    "notes_file": "papers/clip.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd78034ba39d2ce9b5583f6"
+  },
+  {
+    "id": "38b51a93-ccd7-80b9-9ee8-d123c09101c2",
+    "title": "OpenCLIP",
+    "authors": "",
+    "year": "2023",
+    "venue": "CVPR",
+    "status": "Read",
+    "topic_tags": [
+      "text-image alignment",
+      "vision encoder"
+    ],
+    "priority": "Low",
+    "link": "https://arxiv.org/pdf/2212.07143",
+    "notes_file": "papers/openclip.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd780b99ee8d123c09101c2"
+  },
+  {
+    "id": "38b51a93-ccd7-806b-bfd3-c8712f584022",
+    "title": "EVA-Clip",
+    "authors": "",
+    "year": "2023",
+    "venue": "arXiv",
+    "status": "Read",
+    "topic_tags": [
+      "text-image alignment",
+      "vision encoder"
+    ],
+    "priority": "Low",
+    "link": "http://arxiv.org/pdf/2303.15389",
+    "notes_file": "papers/eva-clip.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd7806bbfd3c8712f584022"
+  },
+  {
+    "id": "38b51a93-ccd7-8032-8a00-f378c1e649c9",
+    "title": "SigLip",
+    "authors": "",
+    "year": "2023",
+    "venue": "ICCV",
+    "status": "Read",
+    "topic_tags": [
+      "vision encoder",
+      "text-image alignment"
+    ],
+    "priority": "Low",
+    "link": "https://arxiv.org/pdf/2303.15343",
+    "notes_file": "papers/siglip.md",
+    "notion_url": "https://app.notion.com/p/38b51a93ccd780328a00f378c1e649c9"
+  },
+  {
+    "id": "38e51a93-ccd7-8084-ba83-c868ddfde3ef",
+    "title": "LLaMA",
+    "authors": "",
+    "year": "2023",
+    "venue": "arXiv preprint",
+    "status": "Read",
+    "topic_tags": [
+      "LLM_backbone"
+    ],
+    "priority": "Medium",
+    "link": "https://arxiv.org/pdf/2302.13971",
+    "notes_file": "papers/llama.md",
+    "notion_url": "https://app.notion.com/p/38e51a93ccd78084ba83c868ddfde3ef"
+  },
+  {
+    "id": "38e51a93-ccd7-80e8-a7b4-f6997b0a4dfd",
+    "title": "Vicuna",
+    "authors": "",
+    "year": "2023",
+    "venue": "Blog",
+    "status": "Read",
+    "topic_tags": [
+      "LLM_backbone"
+    ],
+    "priority": "Medium",
+    "link": "https://www.lmsys.org/blog/2023-03-30-vicuna/",
+    "notes_file": "papers/vicuna.md",
+    "notion_url": "https://app.notion.com/p/38e51a93ccd780e8a7b4f6997b0a4dfd"
+  },
+  {
+    "id": "38e51a93-ccd7-80dc-a0f6-f283bfaaaf74",
+    "title": "Flan",
+    "authors": "",
+    "year": "2022",
+    "venue": "arXiv",
+    "status": "Read",
+    "topic_tags": [
+      "LLM_backbone"
+    ],
+    "priority": "Medium",
+    "link": "https://arxiv.org/pdf/2210.11416",
+    "notes_file": "papers/flan.md",
+    "notion_url": "https://app.notion.com/p/38e51a93ccd780dca0f6f283bfaaaf74"
+  },
+  {
+    "id": "38e51a93-ccd7-806f-ae61-dba05077d19e",
+    "title": "LLaMA 2",
+    "authors": "",
+    "year": "2023",
+    "venue": "arXiv",
+    "status": "Read First Pass",
+    "topic_tags": [
+      "LLM_backbone"
+    ],
+    "priority": "",
+    "link": "https://arxiv.org/pdf/2307.09288",
+    "notes_file": "papers/llama-2.md",
+    "notion_url": "https://app.notion.com/p/38e51a93ccd7806fae61dba05077d19e"
+  },
+  {
+    "id": "39051a93-ccd7-8003-8d4a-f8f302459c56",
+    "title": "Qwen",
+    "authors": "",
+    "year": "2023",
+    "venue": "arXiv",
+    "status": "Read First Pass",
+    "topic_tags": [
+      "LLM_backbone"
+    ],
+    "priority": "",
+    "link": "https://arxiv.org/pdf/2309.16609",
+    "notes_file": "papers/qwen.md",
+    "notion_url": "https://app.notion.com/p/39051a93ccd780038d4af8f302459c56"
+  },
+  {
+    "id": "39051a93-ccd7-80f1-90bc-c2cb45700cf0",
+    "title": "BLIP2",
+    "authors": "",
+    "year": "2023",
+    "venue": "ICML",
+    "status": "Read",
+    "topic_tags": [
+      "modality interface"
+    ],
+    "priority": "",
+    "link": "https://arxiv.org/pdf/2301.12597",
+    "notes_file": "papers/blip2.md",
+    "notion_url": "https://app.notion.com/p/39051a93ccd780f190bcc2cb45700cf0"
+  },
+  {
+    "id": "39151a93-ccd7-803b-95c7-d5af0871955d",
+    "title": "LLaVA",
+    "authors": "",
+    "year": "2023",
+    "venue": "Neurips",
+    "status": "Read",
+    "topic_tags": [
+      "modality interface"
+    ],
+    "priority": "",
+    "link": "https://arxiv.org/pdf/2304.08485",
+    "notes_file": "papers/llava.md",
+    "notion_url": "https://app.notion.com/p/39151a93ccd7803b95c7d5af0871955d"
+  },
+  {
+    "id": "39151a93-ccd7-80ac-bb1b-f332de426166",
+    "title": "MM1",
+    "authors": "",
+    "year": "2024",
+    "venue": "ECCV",
+    "status": "Read",
+    "topic_tags": [
+      "ablation"
+    ],
+    "priority": "",
+    "link": "https://arxiv.org/pdf/2403.09611",
+    "notes_file": "papers/mm1.md",
+    "notion_url": "https://app.notion.com/p/39151a93ccd780acbb1bf332de426166"
+  },
+  {
+    "id": "39151a93-ccd7-80b4-aed5-f5503b06bc49",
+    "title": "Flamingo",
+    "authors": "",
+    "year": "2022",
+    "venue": "Neurips",
+    "status": "Read",
+    "topic_tags": [],
+    "priority": "",
+    "link": "https://arxiv.org/pdf/2204.14198",
+    "notes_file": "papers/flamingo.md",
+    "notion_url": "https://app.notion.com/p/39151a93ccd780b4aed5f5503b06bc49"
+  }
+]
